@@ -1,3 +1,4 @@
+
 O sinal de trânsito ficou preso no vermelho às três da tarde, mas ninguém buzinou.
 Dentro de um sedã cinza parado na faixa de pedestres, um homem de terno batia repetidamente com a testa no volante. Ele não gritava. Apenas repetia o movimento em um ritmo mecânico, sujando o painel de sangue, enquanto sua esposa no banco do passageiro tentava segurar seus ombros com as mãos trêmulas, olhando para os lados em busca de socorro.
 Na calçada, uma jovem de uniforme escolar derrubou a mochila e cobriu os ouvidos com força, caindo de joelhos no asfalto quente. Ela olhava para o céu limpo e sem nuvens, murmurando a mesma frase sem parar, os olhos arregalados e cheios de lágrimas, completamente desconectada de tudo ao redor.
@@ -6,3 +7,22 @@ Foi então que três policiais desceram de uma viatura parada no meio do cruzame
 No meio do passo, o policial parou. A arma escorregou de seus dedos e bateu no chão.
 Os outros dois colegas correram para segurá-lo, achando que era um mal súbito. Mas, antes que pudessem tocá-lo, o homem virou o rosto para eles. Suas pupilas tinham dilatado tanto que engoliram toda a cor dos olhos, deixando-os completamente pretos. Com uma força antinatural e sem emitir um único som, ele agarrou o rosto do colega mais próximo com as duas mãos e pressionou os polegares contra as órbitas oculares do rapaz, enquanto o terceiro policial tentava puxá-lo em vão, gritando de horror diante da brutalidade repentina.
 A rua inteira assistiu em silêncio paralisado enquanto o homem que segundos antes estava ali para protegê-los destruía o próprio parceiro no meio do asfalto.
+Do segundo andar da cafeteria na esquina, separado do cruzamento apenas por uma parede de vidro grosso, Daniel não conseguia tirar os olhos do asfalto.
+Ao redor dele, as outras sete pessoas que estavam no salão tinham entrado em colapso ao mesmo tempo. Um homem de avental derrubou uma bandeja de porcelana e agora arranhava os próprios braços até sangrar, com o olhar vazio fixo na parede. Uma senhora sentada perto da porta tapava a boca com as duas mãos, balançando o corpo para frente e para trás em um estado de pânico catatônico.
+Daniel sentia o coração martelar contra as costelas e o suor frio escorrer pela nuca, mas sua mente continuava dolorosamente lúcida. O medo não tinha apagado seu raciocínio; pelo contrário, parecia ter deixado seus sentidos afiados demais.
+Ele olhou para o relógio digital acima do balcão da cafeteria. Marcava 15:00.
+Então, olhou pela janela para o painel luminoso da farmácia do outro lado da rua. Marcava 15:00.
+Os segundos não estavam passando.
+Lá embaixo, o policial de olhos completamente pretos soltou o corpo imóvel do colega no asfalto. O terceiro policial, que até agora gritava em desespero, recuou tropeçando até bater as costas na porta do sedã cinza. Ele apontou a arma com as mãos tremendo violentamente, mas não atirou. A mente dele parecia presa em um conflito brutal entre o treinamento e o choque emocional de ter que matar alguém que conhecia há anos.
+Foi nesse instante que a jovem de uniforme escolar na calçada parou de chorar.
+Ela abaixou as mãos, levantou-se devagar do asfalto quente e virou o rosto diretamente para cima, na direção da janela do segundo andar da cafeteria. Seus olhos também estavam totalmente pretos.
+Ela não olhou para o homem que sangrava ao lado de Daniel, nem para a senhora em pânico perto da porta. Ela cravou o olhar exatamente nos olhos de Daniel. E, levantando o braço direito devagar, apontou o dedo indicador para ele.
+Daniel recuou um passo instintivo, mas o vidro da janela não oferecia proteção nenhuma contra a sensação de ter sido exposto.
+No mesmo segundo em que a jovem apontou o dedo para cima, o homem de avental que arranhava os próprios braços dentro da cafeteria parou. O som das unhas rasgando a pele cessou de repente. A senhora perto da porta também interrompido o balanço do corpo.
+Em uma sincronia silenciosa e antinatural, todas as sete pessoas dentro do salão viraram o pescoço na direção de Daniel. Todos tinham os olhos completamente pretos.
+O pânico ameaçou fechar a garganta de Daniel, mas o instinto de sobrevivência assumiu o controle. Ele percebeu que aquelas pessoas não estavam mais agindo por conta própria; pareciam conectadas a uma mesma frequência, como células de um único organismo que acabara de detectar um corpo estranho.
+O homem de avental deu o primeiro passo em direção a ele, sem pressa, com o rosto totalmente vazio de emoção. A ausência de raiva na expressão daquele homem era muito mais assustadora do que qualquer grito. Não havia ódio ali, apenas a frieza mecânica de alguém cumprindo uma ordem inevitável.
+Daniel olhou rapidamente ao redor. A escada que levava à porta principal da rua estava bloqueada pela senhora e por mais dois clientes que avançavam em silêncio. A única saída era a porta metálica dos fundos, atrás do balcão, que dava acesso ao corredor de serviço e ao beco lateral.
+Ele não correu imediatamente. Sabia que movimentos bruscos poderiam acelerar o avanço deles. Com a respiração controlada, Daniel deu dois passos lentos para trás, mantendo os olhos fixos no homem de avental, enquanto sua mão direita tateava a mesa mais próxima em busca de qualquer objeto pesado.
+Seus dedos fecharam-se ao redor do cabo de uma jarra de vidro grossa.
+No instante em que Daniel apertou a jarra, todos os sete avançaram ao mesmo tempo, sem emitir um único som, apenas o arrastar pesado de sapatos no piso de madeira.
