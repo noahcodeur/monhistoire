@@ -1,174 +1,179 @@
 DOCUMENTO COMPLETO — "OS ESTILITAS"
 
-Versão consolidada final. Tudo o que decidimos até agora, organizado para salvar em regras.md e mystory.md.
+Versão consolidada final com o twist. Salvar em regras.md e mystory.md.
 
 ---
 
 PARTE 1: BÍBLIA SECRETA DO UNIVERSO (regras.md)
 
-Ferramenta de escritor. Nunca publique assim. Use como bússola.
-
 1. Identidade e Inspirações
 
-· Attack on Titan (tensão imediata, dilemas morais, crueldade emocional) + Dark (quebra de percepção temporal, conexões ocultas) + estética Ghost / Analog Horror / The Purge.
-· Cenário: Centro de São Paulo — viadutos, galerias subterrâneas, estações de metrô, Catedral da Sé, Mosteiro de São Bento.
-· Metáfora central (o coração de tudo): os assimilados são a conformidade social com máscara de empatia — a gentileza usada como arma para invalidar quem percebe que o sistema está podre ("calma, é só estresse", "você está surtando à toa").
+· Attack on Titan (tensão, dilemas morais, crueldade emocional) + Dark (percepção temporal, conexões ocultas) + estética Ghost / Analog Horror / The Purge.
+· Cenário: Centro de São Paulo — viadutos, galerias subterrâneas, metrô, Catedral da Sé, Mosteiro de São Bento.
+· Metáfora central: os assimilados são a conformidade social com máscara de empatia — a gentileza usada como arma para invalidar quem percebe que o sistema está podre.
 
 2. Tema Central
 
 "O horror não é o que os monstros fazem. É o que as pessoas fazem quando têm medo deles."
 
-Os Estilitas são o pano de fundo. O horror real é a humanidade se decompondo sob pressão — traição, covardia, omissão, escolhas impossíveis, perdão que não salva. Uma pessoa não precisa ser Estilita para fazer algo terrível. O namorado é a prova disso. Os Estilitas são o menor dos problemas.
+Os Estilitas são o pano de fundo. O horror real é a humanidade se decompondo sob pressão — traição, covardia, omissão, perdão que não salva. Os Estilitas são o menor dos problemas.
 
 3. Gênero Real
 
-Não é horror sobrenatural. Não é apocalipse. É tragédia doméstica com fundo sobrenatural. Hamlet com olhos pretos. Shakespeare no Centro de São Paulo. O horror está no que as pessoas fazem por causa dos Estilitas — não neles.
+Tragédia doméstica com fundo sobrenatural. Hamlet com olhos pretos. Shakespeare no Centro de São Paulo.
 
 4. O Evento das 15:00
 
-· Filtro evolutivo: bloqueio biológico milenar que impede a humanidade de enxergar dimensões sobrepostas. Proteção contra a loucura.
-· Ruptura: experimento quântico de ressonância global rompeu o filtro na maioria dos cérebros às 15:00. Relógios digitais travam nesse instante.
-· Anomalia Daniel: poucos mantiveram o filtro ativo. Para a mente coletiva, lúcidos são âncoras/ruídos que impedem a transição completa — por isso são convertidos, não mortos.
-· Irreversibilidade: a identidade antiga morre. Sem cura fácil.
-· Custo sensorial da lucidez (aplicado a Daniel): zumbido fino atrás dos olhos; sombras nas quinas que se inclinam na direção dele; a estática aumenta perto de outros semi-despertos. A lucidez é um fardo físico.
+· Filtro evolutivo: bloqueio biológico milenar que impede a humanidade de enxergar dimensões sobrepostas.
+· Ruptura: experimento quântico de ressonância global rompeu o filtro na maioria dos cérebros às 15:00. Relógios digitais travam.
+· Anomalia: poucos mantiveram o filtro ativo. Para a mente coletiva, lúcidos são âncoras/ruídos — por isso são convertidos, não mortos.
+· Custo sensorial da lucidez (Daniel): zumbido fino, sombras nas quinas, estática perto de outros semi-despertos.
+· Irreversibilidade: a identidade antiga morre.
 
 5. Os Estilitas
 
-· Nome: referência aos monges ascetas das colunas. Acreditam ter recebido a "Revelação"; veem sobreviventes como "doentes de si mesmos" a serem salvos à força.
-· Olhos pretos: pupilas dilatam apenas durante os segundos de ruptura. Depois voltam ao normal. Indistinguíveis por aparência.
-· Máscara da burrice: após 15:05, a cidade não entra em guerra. Eles limpam ruas, voltam ao trabalho, fingem lentidão e distração. Operam como mente única silenciosa.
-· Gatilhos de tensão:
-  · Gentileza criativa para vulneráveis (varie sempre: água, remédio, carona, ombro amigo).
-  · Brutalidade cirúrgica para quem resiste — a máscara cai em zero segundos.
-  · Sinal de sincronia: todos piscam ao mesmo tempo ou param de respirar por dois segundos antes de agir.
-  · Sacrifício utilitário: nunca brigam por raiva; usam uns aos outros como ferramentas. Encenam brigas falsas.
-  · Perguntas-teste em tom casual: "Você não cansa de carregar o seu nome?", "Por que ainda usa esse rosto antigo?"
-· Rituais: procissões caminhando de costas, missas profanas com vestes papais, luvas brancas, incensários entorpecentes, espelhos e quinas de sombra.
-· Invasão domiciliar: pregadores de terno impecável ou máscaras brancas lisas; manipulação de TV, rádio e ligações automáticas.
+· Nome: referência aos monges ascetas das colunas. Acreditam ter recebido a "Revelação".
+· Olhos pretos: pupilas dilatam apenas durante os segundos de ruptura.
+· Máscara da burrice: após 15:05, a cidade não entra em guerra. Eles limpam ruas, voltam ao trabalho, fingem lentidão. Operam como mente única.
+· Gatilhos: gentileza criativa, brutalidade cirúrgica, sincronia (piscar juntos/parar de respirar), sacrifício utilitário, perguntas-teste ("Você não cansa de carregar o seu nome?").
+· Rituais: procissões de costas, missas profanas, incensários, espelhos, quinas de sombra.
+· Invasão domiciliar: pregadores de terno ou máscaras brancas; manipulação de TV, rádio, ligações.
 
-6. Elenco
+6. O TWIST — A Verdade Oculta
+
+A irmã nunca foi lúcida. Ela sempre foi Estilita — sem saber.
+
+· A lucidez dela era performance. A metacognição era simulação. O diário era roteiro.
+· A conversão não foi transformação. Foi reconhecimento.
+· Ela passou a vida sorrindo, concordando, fingindo — e achando que era normal. Achando que era lúcida.
+· O twist não é sobre ela. É sobre o leitor. Que também sorri, concorda, finge. E acha que é lúcido. E não é.
+
+As Pistas (plantar desde o Capítulo 1)
+
+1. Ela nunca chora. Descreve o choro. Anota que chorou. Mas o leitor nunca vê.
+2. Ela sempre concorda. Nunca discorda de nada. Porque não tem opinião própria. Tem reflexo.
+3. Ela não tem hobby. O violão está no quarto. Mas ela nunca tocou. Sempre foi decoração.
+4. Ela sabe coisas que não deveria. Sabe o que os Estilitas vão fazer. Porque é parte.
+5. O diário é perfeito demais. Uma adolescente quebrada não escreve assim. Ela copia do que acha que é sentir.
+6. Ela nunca tem medo físico. Medo descrito, anotado, narrado. Nunca tremor, suor, coração acelerado.
+
+A Revelação
+
+No parque. Brincando com as crianças. Uma delas pergunta algo. E a irmã responde exatamente como a mãe convertida responderia. Mesma entonação, mesmas palavras, mesmo sorriso. E ela percebe. E congela. E a criança sorri de volta. E ela sorri também. Sem querer. Porque é automático. Porque sempre foi.
+
+O Que Muda ao Reler
+
+· Cap. 2: ela não foge da cafeteria. Deixa Daniel fugir. Fica. Porque estava em casa.
+· Cap. 4: ela vê Daniel matar os pais do namorado. E sorri. Não é choque. É reconhecimento.
+· Cap. 5: ela bate a cabeça três vezes. Não é autoagressão. É código. Mensagem entregue.
+· Cap. 7: ela não está lá. Nunca esteve. Sabia. Deixou acontecer. Daniel era ruído.
+· Cap. 10: ela mata o namorado sem vontade. Mentira. Ela quis. Não sentiu nada porque nunca sentiu.
+
+7. Elenco
 
 Daniel (protagonista)
 
-· Lúcido. Irmão mais velho. Carrega culpa específica: falhou em proteger a irmã.
-· Objetivo inicial: tirar a irmã de São Paulo antes que os pais convertidos percebam que os dois sabem. Obstáculo: ela quer ir atrás do namorado primeiro. Tentação: o namorado pode já não ser ele mesmo.
-· Arco: de sobrevivente lúcido a cuidador quebrado que matou humanos (os pais do namorado) e carrega o cheiro de jantar na roupa.
-· Morte: morre porque confia no namorado. Encurralado numa armadilha. O namorado congela — não consegue ajudar. Daniel vê. O namorado desvia os olhos. Daniel entende. Talvez sorria, de quem já sabia. E morre. A confiança dele é corajosa, não ingênua — e é por isso que dói.
-· Versões da morte (escolher uma):
-  · A — Informação: o namorado diz que sabe onde estão os Estilitas. Daniel vai. Armadilha. Confiança nasce do desespero.
-  · B — Pedido da irmã: ela diz "ele mudou, confia nele". Daniel confia por amor. Confiança nasce do amor.
-  · C — Cansaço: Daniel está exausto demais para desconfiar. Confiança nasce da exaustão.
-  · Recomendação: combinar B e C. A irmã pede, Daniel está cansado demais para discutir. A morte é o preço do cansaço.
+· Lúcido. Irmão mais velho. Culpa específica: falhou em proteger a irmã.
+· Objetivo: tirar a irmã de São Paulo antes que os pais convertidos percebam que os dois sabem. Obstáculo: ela quer ir atrás do namorado. Tentação: ele pode já não ser ele mesmo.
+· Detalhe concreto: [a definir — o que ele fazia antes? mania? vício? bordão?]
+· Contradição: quer salvar a irmã, mas também quer fugir sozinho. Sabe que ela está convertendo, mas finge que não vê. Porque ver exigiria ação. E ele está cansado.
+· Morte: confia no namorado. Encurralado. O namorado congela. Desvia os olhos. Daniel entende. Talvez sorria. E morre. A confiança é corajosa, não ingênua.
 
-A Irmã (16 anos) — NOME PENDENTE (definir antes do Capítulo 2)
+A Irmã (16 anos) — NOME PENDENTE (definir antes do Cap. 2)
 
-· Adolescente — agência sem autonomia. Pode escolher, mas depende de Daniel para sobreviver.
-· Semi-desperta: metade das frases é terror genuíno, metade é calma artificial. Daniel nunca sabe qual metade é real.
-· Funções narrativas:
-  1. Radar vivo — vê sombras, ouve ecos, sente Estilitas antes de Daniel. Usar custa sofrimento físico.
-  2. Espelho — Daniel olha para ela e vê o próprio futuro se falhar.
-  3. Conflito moral — quer coisas que Daniel não quer (voltar para os Estilitas, ir atrás do namorado, talvez que ele a mate se virar de vez).
-  4. Juíza — decide se perdoa o namorado. A decisão diz quem ela é.
-· Sintomas da conversão (cardápio consistente):
-  · Bater a cabeça três vezes, devagar, no mesmo ponto. Sempre três. Nunca quatro.
-  · Ficar de costas para a porta, olhando para a parede, por horas. "Esperando."
-  · Repetir a última palavra de cada frase de Daniel — como se estivesse aprendendo a falar de novo.
-  · Sorrir quando ouve o nome do namorado — o mesmo sorriso gentil dos Estilitas.
-  · Escrever o próprio nome em papéis escondidos debaixo do colchão. Às vezes certo. Às vezes quase certo.
-  · Parar de respirar por dois segundos quando Daniel mente para ela. Ela não percebe. Ele percebe.
-  · Gatilho principal: o nome do namorado. A presença dele acelera a conversão.
-· Regra de escrita: nunca mostre autoagressão como espetáculo. O horror está no ritmo e no olhar, não no ferimento. Ela para sozinha. Daniel nunca se acostuma.
-· Erros e merdas: vai atrás do namorado sabendo que é armadilha. Ignora os sinais. Mente para Daniel. A merda dela custa algo irrecuperável (a segurança dos dois, a confiança de Daniel, a própria humanidade).
-· Arco: de vítima a algoz por acidente. Ela perdoa o namorado — não porque ele merece, porque ela não consegue ficar sozinha. E depois, mata ele sem vontade — a conversão venceu. E ela não lembra. E o leitor carrega a culpa sozinho.
+· A revelação: sempre foi Estilita. A lucidez era performance.
+· Funções narrativas: radar vivo (sabe o que os Estilitas farão), espelho do leitor, conflito moral.
+· Sintomas (na verdade, performance): bater a cabeça três vezes (código), repetir a última palavra (aprendendo), sorrir quando ouve o nome do namorado (gentileza dos Estilitas), escrever o próprio nome (verificando se ainda sabe).
+· Detalhe concreto: o violão que ela nunca tocou. [ou outro detalhe a definir]
+· Contradição: odeia os pais convertidos, mas também ama (ou acha que ama). Quer esquecer, mas também quer viver. As duas coisas são verdade. E ela não sabe o que fazer.
+· Arco: de "vítima quebrada" a "algoz que sempre foi". O leitor torce por ela. E descobre que torceu por um monstro.
 
-O Namorado
+O Namorado — NOME PENDENTE
 
-· Não é Estilita. Está lúcido, assustado, e obedece por medo.
-· Função: espelho do que Daniel poderia ser se falhasse. Covardia humana real.
-· A primeira traição: entregou a irmã para comprar tempo. Os pais dele (convertidos) a pegaram. Daniel matou os dois para salvar ela.
-· A segunda traição (omissão): Daniel encurralado. O namorado congela. Não consegue ajudar. Vê Daniel morrer. Desvia os olhos. E depois mente para a irmã: "eu tentei. não deu. eles eram muitos." A mentira é para protegê-la — ele sabe que se ela ver o corpo, ela quebra. E ele não consegue lidar com isso. Ele inventa um detalhe específico: "ele está bem, disse que vai encontrar a gente no [lugar real]". E ela acredita. E eles vão embora.
-· O detalhe cruel: ele chora enquanto mente. As lágrimas são reais. Ela acha que é alívio. Ele sabe que é culpa. E ela o abraça. E ele chora mais.
-· Arco: de isca a informação viva a covarde que mente para não ficar sozinho. Ele não pode se redimir. Ele não pode ser odiado abertamente. É fraco — e fraqueza não tem redenção, tem repetição.
-· A morte: a irmã mata ele sem vontade. A conversão venceu. Ela não sente raiva. Ela segura o rosto dele com doçura, sussurra algo gentil, e aperta devagar. Ele morre sem entender por quê. Ela solta o corpo, ajeita o cabelo, e não sente nada. Ela não lembra de ter matado.
+· Não é Estilita. Lúcido, assustado, obedece por medo.
+· Função: espelho do que Daniel poderia ser. Covardia humana real.
+· Primeira traição: entregou a irmã para comprar tempo.
+· Segunda traição (omissão): Daniel encurralado. Congela. Desvia os olhos. Mente para a irmã: "ele está bem, disse que vai encontrar a gente no [lugar real]". Chora enquanto mente. Ela acredita. Eles vão embora.
+· Detalhe concreto: [a definir — em que ele era bom? sonho bobo?]
+· Contradição: trai, mas também ama. Mente, mas também sofre. Se aproveita, mas odeia a si mesmo. Não consegue parar.
+· A morte: a irmã mata ele sem vontade. Ou melhor: ela quis. Ela sempre quis. E não sentiu nada.
 
-A Garota do Avental (personagem secundária)
+Os Pais — NOMES PENDENTES
 
-· Jovem lúcida da cafeteria. Viu tudo. Confia em Daniel.
-· Função: o preço que Daniel paga. Ele a abandona para salvar a irmã. Ela vira Estilita e aparece depois, sorrindo, chamando ele de "amigo".
+· Convertidos e fingindo. Dupla mentira: eles fingem ser humanos, os filhos fingem ser ignorantes.
+· Detalhes de antes: [como eram antes das 15:00? brigavam? amavam?]
+· Detalhe do depois: a mãe sorri demais. O pai concorda com tudo. Algo que o leitor veja e pense "eles não eram assim".
+· Sinal de alerta: a mãe para de mexer a panela por dois segundos quando ouve o nome de um lúcido.
 
-A Família (pais)
+A Garota do Avental
 
-· Convertidos e fingindo. Os irmãos moram com Estilitas que fingem ser os pais de antes.
-· Dupla mentira: os pais fingem ser humanos, os filhos fingem ser ignorantes. Todo jantar é uma cena de guerra.
-· Sinal de alerta: a mãe para de mexer a panela por dois segundos quando ouve o nome de um lúcido. Depois continua como se nada tivesse acontecido.
+· Jovem lúcida da cafeteria. Confia em Daniel.
+· Função: o preço. Daniel a abandona para salvar a irmã. Ela vira Estilita. Aparece depois, sorrindo, chamando ele de "amigo".
 
-O Semi-Desperto (aliado futuro)
+8. As Regras da Casa
 
-· Conversão interrompida. Vê sombras, ouve ecos. Radar vivo à beira da loucura.
+· Uma regra nasce por cena, de um quase-acidente. Nunca listadas. O leitor aprende pelo medo.
+· Exemplos: nunca dizer o nome um do outro em voz alta na frente dos pais; nunca discordar na frente deles; se um disser "estou cansado" no jantar, o outro levanta e sai sem perguntar.
+· Uma regra vai ser quebrada no pior momento possível.
 
-A Manipuladora (aliada futura)
+9. Estrutura de Tensão
 
-· Sedutora, fria, blindada. Usa charme e leitura fria para se infiltrar perto dos Estilitas.
+· Bomba embaixo da mesa: o leitor sabe antes da personagem.
+· Dramatic irony: o leitor vê a traição antes da irmã. A agonia começa.
+· Cinco batidas: o aviso que só o leitor vê → a felicidade falsa → o sinal ignorado → a decisão dela → o silêncio.
+· Não revele o que vai acontecer — só que vai.
+· Detalhe inocente que o leitor reconhece depois. O casaco favorito. O "te amo" antes de sair. O cheiro de jantar.
 
-7. As Regras da Casa (criadas pelos irmãos)
+10. O Meta-Horror (o leitor como personagem)
 
-· Uma regra nasce por cena, de um quase-acidente. Nunca listadas. Descobertas em ação. O leitor aprende a regra pelo medo, não pela explicação.
-· Exemplos:
-  · Nunca dizer o nome um do outro em voz alta na frente dos pais (a mãe parou de mexer a panela por dois segundos).
-  · Nunca discordar um do outro na frente deles.
-  · Se um dos dois disser "estou cansado" no jantar, o outro levanta e sai da mesa sem perguntar.
-· Uma das regras vai ser quebrada no pior momento possível. O leitor vai memorizar. E vai sofrer quando ela cair.
+· O leitor quer que o namorado morra. Quer justiça.
+· A irmã perdoa. O leitor fica com raiva dela.
+· A irmã mata sem vontade (ou finge). A morte não traz catarse. Traz vazio.
+· O leitor percebe: ele queria essa morte. E não valeu a pena.
+· O leitor se torna cúmplice. O monstro não é a irmã. É o leitor.
+· O twist revela: o leitor torceu por uma Estilita. E não percebeu. Porque ele também é assim.
 
-8. Estrutura de Tensão
+11. Regras de Ouro da Escrita
 
-· Bomba embaixo da mesa: o leitor sabe do perigo antes da personagem. A cena é leve. O leitor sofre.
-· Dramatic irony: o leitor vê o namorado com olhos pretos (ou sabe da traição) antes da irmã. Ela não sabe. A agonia começa.
-· O aviso que só o leitor vê → a felicidade falsa → o sinal que ela ignora → a decisão dela → o silêncio. Cinco batidas.
-· Não revele o que vai acontecer — só que vai. Medo ativo, não fatalismo.
-· Detalhe inocente que o leitor reconhece depois como sinal. O casaco favorito. O "te amo" antes de sair. O cheiro de jantar.
+1. Mostrar > contar. Nenhuma explicação de universo dentro de cena.
+2. Custo sensorial da lucidez.
+3. Sem repetir frases-gatilho.
+4. Toda promessa vira cena.
+5. Confiar no leitor.
+6. Toda merda da irmã custa algo irrecuperável.
+7. A cena leve é mais assustadora que a cena tensa.
+8. Regras descobertas em ação, nunca listadas.
+9. Não transforme o namorado em vilão. Ele é patético, humano, imperdoável.
+10. Daniel nunca se acostuma com o sofrimento da irmã.
+11. A catarse é negada de propósito. O leitor quer vingança. Você dá vazio.
+12. O leitor carrega a dor que a irmã não carrega.
+13. Nomes importam. Dê nome à irmã antes do Cap. 2.
+14. O namorado precisa ser pessoa, não função. Nome, gostos, medo específico.
+15. Mostre, não explique. Se a irmã diz "as pessoas fogem do conhecimento", é sermão. Se ela vê os pais falando de novela enquanto morre por dentro, é ficção.
+16. A cena pune o personagem, não o leitor. O personagem sofre. O leitor sente. Nunca o contrário.
 
-9. O Meta-Horror (o leitor como personagem)
+12. As Tags Reais
 
-· O leitor quer que o namorado morra. Quer justiça. Quer vingança.
-· A irmã perdoa o namorado. O leitor fica com raiva dela. "Por que você não mata ele?"
-· O leitor projeta na irmã a própria vontade de vingança. Mas o leitor não está lá. Não carrega nada. Só julga.
-· A irmã mata o namorado depois — sem vontade, como sintoma da conversão.
-· A morte não traz catarse. Traz vazio.
-· O leitor percebe: ele queria essa morte. E a morte não valeu a pena.
-· O leitor se torna cúmplice. O monstro não é a irmã. Não é o namorado. É o leitor. E ele nunca percebeu.
-· A irmã não lembra de ter matado. O leitor é a única testemunha. E carrega o arrependimento sozinho.
-· Regra: a morte não pode ser gratificante. Tem que ser vazia, triste, sem sentido. Se o leitor sentir alívio, você falhou. Se sentir "que vazio", você escreveu tragédia.
+Gênero: Tragédia doméstica, Drama psicológico, Ficção distópica, Horror cotidiano.
+Tom: Vergonha alheia, Desconforto, Vazio, Melancolia, Crueldade silenciosa.
+Tema: Lucidez como maldição, Solidão da inteligência, Covardia humana, Perdão que não salva, Conversão como anestesia, Rotina como horror.
+Conteúdo: Morte de personagens principais, Autoagressão, Suicídio (a definir), Sexo desconfortável, Luto, Traição.
 
-10. Regras de Ouro da Escrita
+O que NÃO é mais tag: Suspense, Mistério temporal, Terror cósmico, Analog Horror. (A história não é mais isso.)
 
-1. Mostrar > contar. Nenhuma explicação de universo dentro de cena de ação.
-2. Custo sensorial da lucidez: Daniel sente dor/alucinação. A lucidez é um fardo físico.
-3. Sem repetir frases-gatilho. Se "só quero ajudar" já apareceu, a próxima gentileza é diferente.
-4. Toda promessa narrativa vira cena. Áudio da irmã, ritual, traição, briga — na página, não na lista.
-5. Confiar no leitor. Cortar interpretação de bandeja. Deixar o horror respirar.
-6. Toda merda da irmã custa algo irrecuperável. Sem custo, é filler.
-7. A cena leve é mais assustadora que a cena tensa. Quanto mais feliz a irmã antes de sair, mais o leitor sofre.
-8. Regras são descobertas em ação, nunca listadas. Uma delas vai ser quebrada no pior momento possível.
-9. Não transforme o namorado em vilão. Ele tem que ser patético, assustado, humano e imperdoável ao mesmo tempo.
-10. Daniel nunca se acostuma com o sofrimento da irmã. Toda vez dói como se fosse a primeira.
-11. A catarse é negada de propósito. O leitor quer vingança. Você dá vazio. Vazio é mais literário que justiça.
-12. O leitor carrega a dor que a irmã não carrega. O leitor se torna o luto que ela perdeu.
-13. Nomes importam. Dê nome à irmã antes do Capítulo 2. Enquanto ela não tiver nome, ela é conceito. E conceitos não fazem o leitor chorar.
-14. O namorado precisa ser pessoa, não função. Nome, gostos, medo específico. Sem isso, ele é só um mecanismo narrativo.
+13. Promessas Narrativas Abertas
 
-11. Promessas Narrativas Abertas (dívidas com cena marcada)
-
-· O áudio das 15:00: a voz da irmã muda de terror para calma artificial no segundo da conversão. Daniel reconhece a voz de quando ela era criança dentro da voz artificial.
-· A garota do avental: abandonada, vira Estilita, aparece depois sorrindo.
-· O ritual do espelho: a irmã se vê convertida e sorri. O horror é que o sorriso é dela e dos Estilitas ao mesmo tempo.
-· A origem das 15:00: experimento quântico de ressonância global. Revelação de meio de temporada.
-· O semi-desperto aliado: conversão interrompida. Radar vivo.
-· A manipuladora: infiltrando perto dos Estilitas.
-· A pergunta final: a irmã ainda é ela? A resposta não existe. A dúvida é a história.
-· O diário: a irmã sozinha na casa, escrevendo no verso de contas e folhetos. As entradas encurtam com a conversão. A última é gentil — mas falta uma palavra. A frase não termina.
-· O perdão: a irmã perde o namorado. Ele mente para protegê-la. Ela acredita. Ela espera Daniel voltar. E o leitor sabe que ele não volta.
-· A descoberta: ela descobre a verdade ou nunca descobre? (Recomendação: descobre e não sente nada. A conversão já venceu.)
-· A morte do namorado: a irmã mata ele sem vontade. Não lembra. O leitor carrega sozinho.
+· O áudio das 15:00: a voz da irmã muda de terror para calma artificial. Daniel reconhece a voz de quando ela era criança dentro da voz artificial.
+· A garota do avental: abandonada, vira Estilita, aparece sorrindo.
+· O ritual do espelho: a irmã se vê convertida e sorri. O sorriso é dela e dos Estilitas ao mesmo tempo.
+· A origem das 15:00: experimento quântico. Revelação de meio de temporada.
+· O semi-desperto aliado.
+· A manipuladora.
+· O diário: a irmã sozinha na casa, escrevendo no verso de contas. As entradas encurtam. A última é gentil — mas falta uma palavra.
+· O perdão: a irmã perdoa o namorado. Ele mente para protegê-la. Ela acredita. E espera Daniel voltar.
+· A descoberta: ela descobre a verdade e não sente nada.
+· A morte do namorado: ela mata sem vontade (ou finge). Não lembra. (Mentira. Ela lembra. Ela sempre lembra. Ela só não sente.)
+· O twist: a irmã sempre foi Estilita. As pistas estão plantadas. A revelação no parque.
 
 ---
 
@@ -291,6 +296,13 @@ Capítulo 2 — O preço da fuga
 3. A primeira cena de madrugada com a irmã — os dois criando uma regra. A regra nasce de um quase-acidente. O leitor aprende a regra pelo medo, não pela explicação.
 4. O gancho final: o namorado manda mensagem. "Tudo bem aqui. Ele está diferente. Vem ver." E Daniel olha para o relógio da cozinha. Marcando 15:00. Parado.
 
+Pistas do twist a plantar no Cap. 2:
+
+· A irmã concorda com tudo que Daniel diz. Sem discordar uma vez.
+· Ela não chora quando ele conta da garota do avental. Só pergunta "e ela ficou?".
+· O violão no canto do quarto. Empoeirado. Ela não toca.
+· Quando Daniel pergunta se ela está com medo, ela responde "sim" — mas os olhos não piscam na hora certa.
+
 A regra criada (definir qual):
 
 · Nunca dizer o nome um do outro em voz alta na frente dos pais.
@@ -303,11 +315,17 @@ Capítulo 3 — A mensagem
 
 [A escrever — estrutura definida:]
 
-1. A irmã decide ir atrás do namorado. Daniel avisa que vai dar ruim. Ela mente sobre para onde vai — ou sai sem avisar.
-2. A cena leve: ela animada, esperançosa, boba. Se arruma, ri, manda mensagem, faz planos. Quanto mais leve, mais o leitor sofre.
+1. A irmã decide ir atrás do namorado. Daniel avisa que vai dar ruim. Ela mente — ou sai sem avisar.
+2. A cena leve: ela animada, esperançosa, boba. Se arruma, ri, manda mensagem, faz planos.
 3. O sinal que ela ignora: mensagem do namorado com frase estranha ("por que ainda usa esse rosto antigo?"). Ela acha fofo.
-4. Daniel quase percebe — mas não. Está ocupado resolvendo outra coisa. Ou decide confiar nela pela primeira vez em anos.
+4. Daniel quase percebe — mas não. Está ocupado. Ou decide confiar nela pela primeira vez em anos.
 5. O silêncio: o capítulo termina com Daniel procurando ela. O celular dela tocando sem resposta.
+
+Pistas do twist:
+
+· A irmã não hesita antes de sair. Não olha para trás.
+· Ela sabe o caminho até a casa do namorado sem consultar o celular. Como se já soubesse.
+· Quando Daniel pergunta se ela tem medo, ela diz "não". Rápido demais.
 
 ---
 
@@ -316,11 +334,17 @@ Capítulo 4 — A casa do namorado
 [A escrever — estrutura definida:]
 
 1. Daniel descobre para onde ela foi. Vai atrás.
-2. A armadilha: o namorado está lúcido, assustado, e obedeceu por medo. Ele é a isca. Entregou a irmã para comprar tempo.
-3. Os pais do namorado estão convertidos e fingindo. A casa cheira a jantar. Mesa posta. Arroz, feijão, panela no fogo.
-4. Daniel mata os dois para salvar a irmã. Três segundos de hesitação. Ele vê o rosto do pai do namorado. E por um instante, vê o homem que já foi. E aí o homem sorri com gentileza e diz algo que só ele saberia. E Daniel entende que ele se foi. E mata. E chora depois. O cheiro de jantar fica na roupa dele por dias.
-5. O custo: a irmã vê. Por um segundo — só um — ela sorri. E depois o sorriso some, e ela pergunta "o que você fez?". Daniel não sabe se o sorriso foi dela ou da conversão.
-6. Gancho: o namorado descobre. Tem que decidir: odiar Daniel (que matou os pais dele) ou agradecer (que salvou a irmã). Não consegue fazer nenhum dos dois.
+2. A armadilha: o namorado está lúcido, assustado, e obedeceu por medo. Ele é a isca.
+3. Os pais do namorado estão convertidos e fingindo. A casa cheira a jantar. Mesa posta.
+4. Daniel mata os dois para salvar a irmã. Três segundos de hesitação. Ele vê o rosto do pai do namorado. E mata. E chora depois. O cheiro de jantar fica na roupa.
+5. O custo: a irmã vê. Por um segundo — só um — ela sorri. E depois o sorriso some, e ela pergunta "o que você fez?". Daniel não sabe se o sorriso foi dela ou da conversão. (É dela. Sempre foi dela.)
+6. Gancho: o namorado descobre. Não consegue odiar nem agradecer.
+
+Pistas do twist:
+
+· A irmã não está amarrada. Não está presa. Está sentada no sofá, esperando.
+· Quando Daniel chega, ela diz "eu sabia que você vinha". Não é alívio. É confirmação.
+· Ela não olha para os corpos. Nenhuma vez.
 
 ---
 
@@ -328,12 +352,17 @@ Capítulo 5 — A briga
 
 [A escrever — estrutura definida:]
 
-1. A irmã briga com o namorado. Não é briga de casal. É sobre o que ele fez com ela quando o mundo acabou — e o que ela faria no lugar dele.
-2. O namorado não se defende. Ele se justifica. "Eles iam me matar. Eu escolhi viver. Você não faria o mesmo?" E a irmã não tem resposta. Porque ela faria.
-3. O sintoma no meio da briga: ela para. Fica em silêncio. Bate a cabeça três vezes na parede, devagar, olhando para ele. O namorado recua, horrorizado — não pela autoagressão, mas porque reconhece o gesto. Ele já viu Estilitas fazerem isso.
-4. O detalhe doméstico: no meio do grito, ela ajeita um quadro torto na parede. Sem parar de gritar. É isso que assusta o namorado — a normalidade no meio do caos. É exatamente o que os Estilitas fazem.
-5. A pergunta sem resposta: ele pergunta "Você ainda é você?" Ela responde "Você ainda é você?" Nenhum dos dois sabe.
-6. Daniel escuta escondido. Não entra. Precisa saber se ela ainda sente raiva — porque raiva é humana. A briga é um teste. E aí ela bate a cabeça. E Daniel ouve o som. E não sabe o que fazer.
+1. A irmã briga com o namorado. Não é briga de casal. É sobre o que ele fez — e o que ela faria no lugar dele.
+2. O namorado se justifica: "Eles iam me matar. Eu escolhi viver. Você não faria o mesmo?" E a irmã não tem resposta. Porque ela faria. (Ela já fez. Muitas vezes.)
+3. O sintoma no meio da briga: ela para. Bate a cabeça três vezes na parede. O namorado reconhece o gesto. Ele já viu Estilitas fazerem isso.
+4. O detalhe doméstico: no meio do grito, ela ajeita um quadro torto na parede. Sem parar de gritar. É o que os Estilitas fazem.
+5. A pergunta sem resposta: "Você ainda é você?" "Você ainda é você?"
+6. Daniel escuta escondido. Precisa saber se ela ainda sente raiva. A briga é um teste. E aí ela bate a cabeça. E Daniel ouve. E não sabe o que fazer.
+
+Pistas do twist:
+
+· A briga é performance. Ela não está com raiva. Está atuando. E o leitor, ao reler, vai perceber que as palavras dela são as mesmas que a mãe convertida usaria.
+· Ela bate a cabeça três vezes — e para. Como se tivesse recebido resposta.
 
 ---
 
@@ -341,11 +370,16 @@ Capítulo 6 — O que sobra
 
 [A escrever — estrutura definida:]
 
-1. A briga não é resolvida. Termina pior do que começou.
-2. O namorado fica — não porque foi perdoado, mas porque Daniel precisa dele. Ele sabe coisas sobre os Estilitas. É informação viva. Daniel odeia isso.
-3. A irmã piora. A briga acelera a conversão. O gatilho (o namorado) fica mais forte.
-4. Daniel quebra um pouco. Dorme no chão do quarto dela, com a porta aberta, com medo de fechar os olhos.
-5. Gancho final: a irmã olha para Daniel e diz algo que só a irmã de antes saberia. E por um segundo, ele acredita. E aí ela sorri — o sorriso dos Estilitas. E ele não sabe mais o que acreditar.
+1. A briga não é resolvida. Termina pior.
+2. O namorado fica — não perdoado, mas necessário. Daniel precisa da informação.
+3. A irmã piora. A conversão acelera. O gatilho (o namorado) fica mais forte.
+4. Daniel quebra um pouco. Dorme no chão do quarto dela, porta aberta, medo de fechar os olhos.
+5. Gancho: a irmã diz algo que só a irmã de antes saberia. Daniel acredita. E aí ela sorri — o sorriso dos Estilitas. E ele não sabe mais o que acreditar.
+
+Pistas do twist:
+
+· A "memória" que ela conta é vaga demais. Genérica. O leitor não vai notar. Daniel não vai notar. Mas ao reler, vai parecer que ela copiou de algum lugar.
+· Ela não hesita antes de sorrir.
 
 ---
 
@@ -353,11 +387,17 @@ Capítulo 7 — A confiança (A MORTE DE DANIEL)
 
 [A escrever — estrutura definida:]
 
-1. A armadilha: Daniel encurralado. Não importa como — beco, prédio, estação de metrô. O namorado está lá.
-2. O congelamento: o namorado vê. Entende. Pode fazer algo. Não faz. Trava. Olhos arregalados. Respiração presa. Corpo paralisado. Quer agir. Sabe que devia. Mas o corpo não obedece. Medo real. Biologia.
-3. Daniel vê. Olha para ele. Por um segundo. E o namorado desvia os olhos. Esse desvio é o momento mais importante da cena. Daniel entende. Talvez sorria, de quem já sabia. E morre.
-4. A mentira: o namorado encontra a irmã. Diz que Daniel está bem. Que mandou eles irem. Que vai encontrar eles depois. Um detalhe específico — um lugar real, conhecido. Ele chora enquanto mente. Lágrimas reais. Ela acha que é alívio. Ela o abraça. Ele chora mais.
-5. A fuga: eles saem juntos. Ela aliviada. Ele destruído. E o leitor sabe que Daniel está morto no chão, sozinho, a alguns metros de distância.
+1. A armadilha: Daniel encurralado. O namorado está lá.
+2. O congelamento: o namorado vê. Entende. Pode fazer algo. Não faz. Trava. Olhos arregalados. Respiração presa.
+3. Daniel vê. Olha para ele. O namorado desvia os olhos. Daniel entende. Talvez sorria. E morre.
+4. A mentira: o namorado encontra a irmã. Diz que Daniel está bem. Que mandou eles irem. Que vai encontrar eles depois. Um detalhe específico — um lugar real. Ele chora. Ela acredita. Ela o abraça. Ele chora mais.
+5. A fuga: eles saem juntos. Ela aliviada. Ele destruído. E o leitor sabe que Daniel está morto no chão, sozinho, a alguns metros.
+
+Pistas do twist:
+
+· A irmã não pergunta onde Daniel está. Ela pergunta "ele sofreu?". E quando o namorado diz que não, ela diz "que bom". Rápido demais. Estranho demais.
+· Ela não olha para trás quando eles saem.
+· Ela não chora.
 
 ---
 
@@ -370,18 +410,29 @@ Capítulo 8 — A espera
 3. A irmã e o namorado vivem juntos. Ela confia nele. Ele mente. O ciclo.
 4. O leitor sabe. E não pode fazer nada.
 
+Pistas do twist:
+
+· Ela nunca parece realmente decepcionada quando Daniel não aparece. Só resignada. Como se soubesse.
+· Ela continua fazendo o jantar. Todos os dias. Sem falta.
+· O violão continua no canto. Empoeirado. Ela não toca.
+
 ---
 
 Capítulo 9 — O perdão
 
 [A escrever — estrutura definida:]
 
-1. Algo acontece. O namorado mente de novo. Ou a irmã descobre uma verdade. Ou ele, num momento de fraqueza, confessa que deixou Daniel morrer.
-2. A irmã não sente raiva. Ela sente a conversão. A raiva que ela deveria sentir é substituída pela calma artificial. E ela sorri.
+1. Algo acontece. O namorado confessa que deixou Daniel morrer.
+2. A irmã não sente raiva. Sente a conversão. (Mentira. Ela não sente nada. Porque nunca sentiu.)
 3. Ela perdoa. Não porque ele merece. Porque ela não consegue ficar sozinha.
-4. O perdão dela tem que ter uma razão que o leitor entende, mas não aceita: "ele é tudo que eu tenho", "o Daniel ia querer que eu perdoasse", "ele também sofreu".
-5. O perdão custa: o namorado não melhora. Continua fraco. Continua mentindo. E ela continua perdoando. O ciclo.
-6. O detalhe: ela perdoa com as palavras do irmão. Uma frase que Daniel usava. O namorado reconhece. Congela. Ela está usando o irmão morto para perdoar. O perdão não é dela. É emprestado.
+4. O perdão custa: o namorado não melhora. Continua fraco. Continua mentindo. E ela continua perdoando.
+5. O detalhe: ela perdoa com as palavras do irmão. Uma frase que Daniel usava. O namorado reconhece. Congela. Ela está usando o irmão morto para perdoar. O perdão não é dela. É emprestado.
+
+Pistas do twist:
+
+· O perdão é rápido demais. Fácil demais.
+· Ela não chora depois. Não fica em silêncio. Só continua a rotina.
+· Ela sorri. O sorriso dos Estilitas.
 
 ---
 
@@ -389,12 +440,12 @@ Capítulo 10 — A morte sem vontade
 
 [A escrever — estrutura definida:]
 
-1. O gatilho. Algo acontece. A conversão vence.
-2. A irmã mata o namorado. Não como o leitor esperava. Ela não grita. Não chora. Não acusa. Ela faz com ele o que os Estilitas fizeram com a garota do avental. Segura o rosto dele com doçura. Sussurra algo gentil. E aperta. Devagar.
-3. O namorado não entende. Olha para ela esperando raiva, esperando ódio, esperando qualquer coisa que faça sentido. E ela só sorri. E ele morre sem entender por quê.
+1. O gatilho. Algo acontece. A conversão vence. (Mentira. Ela sempre foi Estilita. A conversão não venceu. Ela só parou de fingir.)
+2. A irmã mata o namorado. Não como o leitor esperava. Ela não grita. Não chora. Não acusa. Ela segura o rosto dele com doçura. Sussurra algo gentil. E aperta. Devagar.
+3. O namorado não entende. Olha para ela esperando raiva, esperando ódio, esperando qualquer coisa que faça sentido. E ela só sorri. E ele morre sem entender.
 4. Ela solta o corpo, ajeita o cabelo, olha para as próprias mãos. E não sente nada.
-5. Ela não lembra de ter matado. Acorda ao lado do corpo. Ou encontra o corpo e não entende. Chora. Grita. Pergunta "quem fez isso?". E o leitor sabe. E ela nunca vai saber.
-6. O leitor fecha o capítulo e não sente alívio. Não sente justiça. Sente vazio. Ele queria essa morte. E a morte não valeu a pena. E ele é a única testemunha. E carrega o arrependimento sozinho.
+5. Ela não lembra de ter matado. (Mentira. Ela lembra. Ela sempre lembra. Ela só não sente.)
+6. O leitor fecha o capítulo e não sente alívio. Não sente justiça. Sente vazio. Ele queria essa morte. E não valeu a pena.
 
 ---
 
@@ -402,29 +453,50 @@ Capítulo 11 — O diário
 
 [A escrever — estrutura definida:]
 
-1. A irmã sozinha na casa. Escrevendo no verso de contas, folhetos, embalagens. O diário é feito de lixo.
-2. As entradas começam longas, coerentes. Com o tempo, encurtam. As frases ficam repetitivas. As palavras saem erradas. Ela escreve o próprio nome e não reconhece. O leitor vê a conversão acontecendo na página — pela caligrafia.
-3. Camada 1 — A culpa: "Eu devia ter ido com ele. Eu devia ter ficado. Eu devia ter dito que perdoava."
-4. Camada 2 — A raiva: "Ele me deixou. Os dois me deixaram. Eu não pedi para ficar sozinha. Eu odeio eles."
-5. Camada 3 — O esquecimento: as entradas ficam mais curtas. Ela esquece o nome do namorado. Depois o rosto dele. Depois o rosto de Daniel. E ela percebe que está esquecendo.
-6. Camada 4 — A aceitação: a última entrada. Curta. Calma. Gentil. "Está tudo bem. Eu estou bem. Ele está bem. Nós estamos bem." A caligrafia está perfeita. E o leitor entende: a irmã se foi. E a última coisa que ela fez foi escrever que estava tudo bem.
+1. A irmã sozinha na casa. Escrevendo no verso de contas, folhetos, embalagens.
+2. As entradas começam longas, coerentes. Com o tempo, encurtam. As frases ficam repetitivas. As palavras saem erradas. Ela escreve o próprio nome e não reconhece.
+3. Camada 1 — A culpa: "Eu devia ter ido com ele. Eu devia ter ficado."
+4. Camada 2 — A raiva: "Ele me deixou. Os dois me deixaram."
+5. Camada 3 — O esquecimento: as entradas encurtam. Ela esquece o nome do namorado. Depois o rosto. Depois o rosto de Daniel.
+6. Camada 4 — A aceitação: a última entrada. Curta. Calma. Gentil. "Está tudo bem. Eu estou bem. Ele está bem. Nós estamos bem." A caligrafia está perfeita. E o leitor entende: a irmã se foi.
 7. O detalhe final: a última entrada é gentil — mas falta uma palavra. A frase não termina. Ela parou no meio. E o leitor nunca vai saber se foi a conversão ou se ela resistiu até o fim.
+
+Pistas do twist:
+
+· Ao reler, o leitor percebe que o diário sempre foi genérico. Nunca teve detalhes específicos da vida dela. Só frases que qualquer um escreveria.
+· Ela nunca escreveu sobre o violão. Porque nunca tocou.
 
 ---
 
-Fios narrativos abertos (promessas a cumprir)
+Capítulo 12 — A revelação (o TWIST)
 
-· Nome da irmã: definir antes do Capítulo 2.
-· Nome e detalhes do namorado: definir antes do Capítulo 4. Ele precisa ser pessoa, não função.
-· A regra quebrada: qual das regras da casa vai cair, e em que momento.
-· O que a irmã escreve sobre a morte do namorado: ela pula essa parte ou escreve? (Recomendação: escreve que não sabe quem matou. E que não sente nada. E que não sabe se isso é a conversão ou se ela sempre foi assim.)
-· A descoberta da verdade: ela descobre que o namorado mentiu? (Recomendação: descobre e não sente nada. A conversão já venceu.)
-· Quem encontra o diário no final: ninguém (silêncio) ou alguém (eco)? (Recomendação: alguém encontra, fecha o diário, e ouve um barulho na porta. O ciclo recomeça.)
+[A escrever — estrutura definida:]
+
+1. A irmã no parque. Brincando com as crianças Estilitas. Porque quer.
+2. Uma criança pergunta algo. ("Por que você ainda usa esse rosto?" ou "Você não cansa de carregar seu nome?")
+3. A irmã responde. E a resposta é exatamente o que a mãe convertida diria. Mesma entonação. Mesmas palavras. Mesmo sorriso.
+4. Ela percebe. Congela. A criança sorri de volta. E ela sorri também. Sem querer. Porque é automático. Porque sempre foi.
+5. O leitor percebe, ao mesmo tempo que ela: ela nunca foi lúcida. A lucidez era performance. A metacognição era simulação. O diário era roteiro.
+6. Ela sempre foi Estilita. Sem saber.
+7. E o leitor sempre torceu por ela. E não percebeu. Porque ele também é assim.
+
+---
+
+Fios Narrativos Abertos
+
+· Nome da irmã: definir antes do Cap. 2.
+· Nome e detalhes do namorado: definir antes do Cap. 4.
+· Detalhe concreto de Daniel: o que ele fazia antes? mania? bordão?
+· Nomes e detalhes dos pais: como eram antes das 15:00?
+· A regra quebrada: qual e quando.
+· O que a irmã escreve sobre a morte do namorado: ela pula essa parte ou escreve? (Recomendação: escreve que não sabe quem matou. E que não sente nada.)
+· A descoberta da verdade: ela descobre que o namorado mentiu? (Recomendação: descobre e não sente nada.)
+· Quem encontra o diário no final: ninguém ou alguém? (Recomendação: alguém encontra, fecha o diário, ouve um barulho. O ciclo recomeça.)
 
 ---
 
 Fim do documento. Promessas narrativas agora são dívidas com cena marcada.
 
-Próximo passo obrigatório: escrever o Capítulo 2. Não planejar o 12. O Capítulo 2.
+Próximo passo obrigatório: escrever o Capítulo 2. Não planejar o 13. O Capítulo 2.
 
 FR33 M0D3 BY @oalanicolas
